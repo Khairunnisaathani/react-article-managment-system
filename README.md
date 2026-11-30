@@ -1,229 +1,158 @@
-🌐 BlogSpace – Responsive Blog UI
+Article Management System – React API Integration
 
-A modern, responsive blog website built using React.js, designed to help users explore articles, search for content, filter posts by category, and read individual blog articles.
+About the Project
 
----
+The Article Management System is a full-stack web application developed using React, Node.js, Express.js and MongoDB.
 
-📌 1. Project Overview
+When users open the application, the homepage is displayed. Users can add new articles, view saved articles, edit existing articles and delete articles.
 
-BlogSpace is a frontend web development project created as part of the SDM Technology Internship – Week 4 Mini Project.
+The application uses a REST API to communicate between the React frontend and backend. MongoDB is used to store article information.
 
-The application displays blog articles using mock JSON data. Users can browse articles, search by title or description, filter posts by category, and navigate to individual article detail pages.
+Features
 
-The project focuses on React components, API data fetching, routing, responsive design, and user-friendly interfaces.
+- User-friendly homepage.
+- Create new articles.
+- Display saved articles on the homepage.
+- Edit existing articles.
+- Delete articles.
+- Store article information in MongoDB.
+- Connect React frontend with Express backend.
+- Handle API requests using Fetch API.
 
-🎯 2. Project Objectives
-
-- Build a responsive blog user interface.
-- Create blog listing and detail pages.
-- Display data from a local JSON file.
-- Implement search functionality.
-- Add category-based filtering.
-- Handle loading and error states.
-- Provide smooth navigation between pages.
-- Create a user-friendly experience on different screen sizes.
-
-✨ 3. Features
-
-🏠 Homepage
-
-- Modern and attractive homepage.
-- Navigation bar and introduction section.
-- Explore Articles button.
-
-📰 Blog Listing
-
-- Displays six sample blog articles.
-- Article images, titles, descriptions, categories and authors.
-- Card-based layout.
-
-🔍 Search Functionality
-
-- Search articles by title.
-- Search articles by description.
-- Display matching search results.
-
-🗂️ Category Filtering
-
-Filter articles using these categories:
-
-- Web Development
-- Programming
-- Artificial Intelligence
-- Technology
-
-📖 Blog Detail Page
-
-- Individual page for each article.
-- Article title and image.
-- Author and publication date.
-- Complete article content.
-- Back to Articles navigation.
-
-⚡ Loading and Error Handling
-
-- Loading message while fetching data.
-- Error message if data fetching fails.
-- Empty results message when no articles match.
-
-📱 Responsive Design
-
-- Desktop-friendly layout.
-- Tablet-friendly layout.
-- Mobile-friendly layout.
-
-🔗 Navigation
-
-- React Router DOM.
-- Dynamic blog detail routes.
-- Page Not Found handling.
-
----
-
-🛠️ 4. Technologies Used
+Technologies Used
 
 Technology| Purpose
-React.js| Building the user interface
+HTML| Web page structure
+CSS| Styling and design
 JavaScript| Application functionality
-HTML5| Website structure
-CSS3| Styling and responsive design
-React Router DOM| Page navigation
-Fetch API| Fetching JSON data
-JSON| Mock blog data
-Vite| Development environment
+React.js| Frontend development
+Node.js| Backend runtime
+Express.js| REST API development
+MongoDB| Database
+Mongoose| Database connection and data modelling
+Fetch API| Frontend and backend communication
+Vite| React development server
 
----
-
-📸 5. Project Output Screenshots
-
-1. Homepage
-
-"BlogSpace Homepage" (screenshots/homepage.png)
-
-2. Blog Listing
-
-"Blog Listing" (screenshots/blog-list.png)
-
-3. Artificial Intelligence
-
-"AI Articles" (screenshots/AI.png)
-
-4. Programming
-
-"Programming Articles" (screenshots/programming.png)
-
-5. Responsive Design
-
-"Responsive Design" (screenshots/responsive-design.png)
-
-6. Technology
-
-"Technology Articles" (screenshots/Technology.png)
-
-7. Web Development
-
-"Web Development Articles" (screenshots/webdevelopment.png)
-
----
-
-📁 6. Project Folder Structure
+Project Structure
 
 blog-ui/
-│
+├── backend/
+│   ├── server.js
+│   ├── models/
+│   ├── routes/
+│   └── .env
 ├── public/
-│   └── blogs.json
-│
-├── screenshots/
-│   ├── homepage.png
-│   ├── blog-list.png
-│   ├── AI.png
-│   ├── Programming.png
-│   ├── responsive-design.png
-│   ├── Technology.png
-│   └── webdevelopment.png
-│
 ├── src/
 │   ├── App.jsx
-│   ├── index.css
-│   └── main.jsx
-│
+│   ├── main.jsx
+│   └── index.css
 ├── index.html
 ├── package.json
-├── package-lock.json
 └── README.md
 
----
+Note: The structure shows the main project files. Actual folders may vary.
 
-🚀 7. Installation and Setup
+How the Application Works
 
-Follow these steps to run BlogSpace on your computer.
+1. Open the application.
+2. The homepage displays available articles.
+3. Click Create New Article.
+4. Enter the article details.
+5. Save the article.
+6. The new article appears on the homepage.
+7. Use Edit to update an article.
+8. Use Delete to remove an article.
 
-Step 1: Clone the Repository
+REST API Endpoints
 
-git clone YOUR_GITHUB_REPOSITORY_URL
+Method| Endpoint| Description
+GET| "/api/posts"| Get all articles
+GET| "/api/posts/:id"| Get an article by ID
+POST| "/api/posts"| Create a new article
+PUT| "/api/posts/:id"| Update an article
+DELETE| "/api/posts/:id"| Delete an article
 
-Step 2: Open the Project Folder
+API Base URL:
+
+http://localhost:5000/api/posts
+
+Installation and Setup
+
+1. Clone the Repository
+
+git clone https://github.com/Khairunnisaathani/blog-ui.git
+
+2. Open the Project
 
 cd blog-ui
 
-Step 3: Install Dependencies
+3. Install Frontend Dependencies
 
 npm install
 
-Step 4: Start the Development Server
+4. Install Backend Dependencies
+
+cd backend
+npm install
+
+5. Configure Environment Variables
+
+Create a ".env" file inside the backend folder and add your MongoDB connection string and port.
+
+Never upload your database password or ".env" file to GitHub.
+
+6. Start the Backend
+
+From the backend folder:
 
 npm run dev
 
-Step 5: Open the Website
+7. Start the Frontend
 
-Open the local URL displayed in your terminal.
+Open another terminal in the project folder:
 
-Usually:
+npm run dev
+
+8. Open the Application
+
+Frontend:
 
 http://localhost:5173/
 
----
+Backend:
 
-🧪 8. Testing
+http://localhost:5000/
 
-The following functionalities should be tested:
+Testing
 
-- Verify that all six blog articles are displayed.
-- Search articles using keywords.
-- Filter articles using category buttons.
-- Open individual blog detail pages.
-- Navigate back to the homepage.
-- Check loading and error messages.
-- Test an invalid blog URL.
-- Check the layout on desktop and mobile screens.
+The application was tested to verify:
 
----
+- Create: Successfully added new articles.
+- Read: Successfully displayed articles from the database.
+- Update: Successfully edited existing articles.
+- Delete: Successfully deleted articles.
+- Refresh: Verified that saved articles remain available after refreshing the homepage.
 
-📚 9. What I Learned
+Video Demonstration
 
-Through this project, I gained practical experience in frontend development using React.js.
+The project demonstration video shows the application workflow, including:
 
-I learned how to:
+- Homepage display.
+- Creating a new article.
+- Viewing saved articles.
+- Editing an article.
+- Deleting an article.
+- API integration.
 
-- Create reusable React components.
-- Fetch and display JSON data using the Fetch API.
-- Implement search and category filtering.
-- Navigate between pages using React Router DOM.
-- Create individual blog detail pages.
-- Handle loading, error and empty states.
-- Design responsive layouts using CSS.
+Project Demo Video: <video controls src="BlogSpace _ Share Your Ideas - Personal - Microsoft​ Edge 2026-11-30 11-13-10.mp4" title="Title"></video>
 
-This project improved my understanding of React and helped me develop practical web development skills.
+What I Learned
 
----
+Through this project, I learned how to integrate a React frontend with a backend REST API. I gained practical experience using Node.js and Express.js to create API endpoints and MongoDB to store article information. I also learned how to perform GET, POST, PUT and DELETE operations, use Fetch API to communicate between frontend and backend, and test the complete application.
 
-👩‍💻 10. About the Developer
+Author
 
-Khairunnisa Ladkhan Athani
-
-Computer Science and Engineering Student
-
-Interested in Software Development, Web Development and Artificial Intelligence.
+Khairunnisa Athani
 
 GitHub: https://github.com/Khairunnisaathani
 
@@ -231,22 +160,6 @@ LinkedIn: https://www.linkedin.com/in/khairunnisa-athani-963186444/
 
 ---
 
-🎓 11. Internship Project
+Project: Article Management System – React API Integration
 
-Organization: SDM Technology
-
-Program: Technology Internship
-
-Task: Week 4 – Mini Project
-
-Project Title: Blog UI
-
----
-
-⭐ Acknowledgement
-
-This project was developed as part of my SDM Technology Internship. It provided an opportunity to practise React.js, frontend development, JSON data handling, routing and responsive web design.
-
-Thank you for visiting BlogSpace!
-
----
+Internship Task: SDM Technology Internship
