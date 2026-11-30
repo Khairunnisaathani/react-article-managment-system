@@ -136,10 +136,14 @@ The application was tested to verify:
   ## Application Screenshots
 
 ### Homepage
-![Homepage](output/homepage.png)
+## Homepage
+
+![Homepage](./output/homepage.png)
 
 ### Article
-![Article](output/Article.png)
+
+
+![Article](./output/Article.png)
 
 Video Demonstration
 
