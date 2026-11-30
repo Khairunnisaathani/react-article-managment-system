@@ -133,6 +133,14 @@ The application was tested to verify:
 - Delete: Successfully deleted articles.
 - Refresh: Verified that saved articles remain available after refreshing the homepage.
 
+  ## Application Screenshots
+
+### Homepage
+![Homepage](output/homepage.png)
+
+### Article
+![Article](output/Article.png)
+
 Video Demonstration
 
 The project demonstration video shows the application workflow, including:
