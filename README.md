@@ -144,7 +144,7 @@ The project demonstration video shows the application workflow, including:
 - Deleting an article.
 - API integration.
 
-Project Demo Video: <video controls src="BlogSpace _ Share Your Ideas - Personal - Microsoft​ Edge 2026-11-30 11-13-10.mp4" title="Title"></video>
+Project Demo Video: https://drive.google.com/drive/folders/1_TfyCwjJm149eQhuzkuGDIY0dTbYmcfx
 
 What I Learned
 
